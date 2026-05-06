@@ -1,0 +1,7 @@
+I don't have a clock tool, but I can check the system time.
+
+[tool_use id=toolu_01PdJAfQLPmsbT4LwYBHdPsab name=Bash]
+{
+  "command": "date",
+  "description": "Show current date and time"
+}
